@@ -56,13 +56,5 @@ Survey analysis also identified substantial incomplete-response patterns and wea
 * Predictive accuracies of 36.5% and 30.2% were low; the models should not be presented as reliable predictors of individual motivations.
 * The report does not specify all model-validation details or a reproducible evaluation pipeline. These should be checked against the original notebooks before adding stronger performance claims.
 
-## Repository contents
-.
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── notebooks/
-    └── sds_datathon_2026.ipynb 
-
 ## Team and contributions
 Team members: Ava Lak Sze Leng, Joshua Lucius Lim Shao Po, Mico Hsu Hsin Yu, Cao Yuhan, and Lim Zheng Yang.
